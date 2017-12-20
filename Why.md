@@ -1,4 +1,4 @@
-### Why did I build this extension ?
+### Why did I build this software ?
 
 I'm just an ordinary coder with a standard nine-to-five developer job. I'm not an MVP, a Google developer expert or anything like it. But a few years ago I felt like I was out of touch with modern software development, and through various media became aware of Visual Studio Extensions.
 
