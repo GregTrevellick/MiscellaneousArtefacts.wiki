@@ -1,4 +1,4 @@
-This software should be considered [Charity Ware](http://charityware.info/).
+My Visual Studio extensions should be considered [Charity Ware](http://charityware.info/).
 
 - The [Charity Ware](http://charityware.info/) status does NOT form part of the software licence agreement. 
 
