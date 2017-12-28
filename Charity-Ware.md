@@ -9,3 +9,7 @@ My Visual Studio extensions should be considered [Charity Ware](http://charitywa
 - Put simply, a little currency to charity is much better than a lot of currency to me.
 
 To let me know of any donations, simply click [here](https://github.com/GregTrevellick/MiscellaneousArtefacts/issues) and leave as much or as little information as you like.
+
+### Why ?
+
+Click [here](https://github.com/GregTrevellick/MiscellaneousArtefacts/wiki/Why) to find out why I created this software.
