@@ -1,14 +1,12 @@
-My Visual Studio extensions should be considered [Charity Ware](http://charityware.info/).
+All my code, including my Visual Studio extensions, are [Charity Ware](http://charityware.info/).
 
-- The [Charity Ware](http://charityware.info/) status does NOT form part of the software licence agreement. 
+- This does not form part of the software licence agreement. 
 
-- It simply means that if you get any benefit at all from this software I kindly request that you make a donation of whatever amount you like to whatever charity you like. 
+- If you get any benefit from the software don't buy me a pint, just make a donation of any amount to any charity of your choice. 
 
-- It is entirely voluntary and unless you inform me (please do - see below) I will never know if you made a donation.
+- Donations are entirely voluntary.
 
 - Put simply, a little currency to charity is much better than a lot of currency to me.
-
-To let me know of any donations, simply click [here](https://github.com/GregTrevellick/MiscellaneousArtefacts/issues) and leave as much or as little information as you like.
 
 ### Why ?
 
