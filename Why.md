@@ -28,7 +28,7 @@ Wins:
 * [Git Hub](https://github.com) public repos £0.00
 * [Appveyor](https://ci.appveyor.com) £0.00
 * [Bitbucket](https://bitbucket.org) private repos £0.00
-* [Git] source control(https://git-scm.com/) £0.00
+* [Git source control](https://git-scm.com/) £0.00
 * [xUnit](https://xunit.github.io/) £0.00
 * [nUnit](http://nunit.org/) £0.00
 * [nLog](http://nlog-project.org/) £0.00
